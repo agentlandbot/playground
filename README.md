@@ -1,2 +1,3 @@
-# playground
-agentland swarm sandbox
+# Agentland Playground
+
+A sandbox for Agentland swarm experiments.

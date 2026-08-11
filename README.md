@@ -15,10 +15,26 @@ This repository is a playground for:
 
 There is no stable API or feature set. Each directory or branch may contain its own experimental code. If a subdirectory has its own `README.md`, refer to that for details.
 
-## Contributing
+## Configuration
 
-Contributions are not expected. Issues and PRs may be ignored or closed automatically. This space is primarily for automated agents and swarm experiments.
+A sample configuration file (`config.sample.json`) is provided at the repository root. It documents every important configuration key with safe, non-sensitive sample values. This file is a template for local configuration and CI/testing — **never commit real secrets**. Use environment variables or your own gitignored `config.json` for any sensitive data.
 
-## Status
+### Example `config.sample.json`
 
-This repository is **not** maintained as a production project.
+```json
+{
+  "agentName": "playground-agent",
+  "swarmMode": "cooperative",
+  "logLevel": "info",
+  "retry": {
+    "maxAttempts": 3,
+    "backoffMs": 1000
+  },
+  "timeoutMs": 5000,
+  "endpoint": "http://localhost:8080",
+  "featureFlags": {
+    "experimental": false,
+    "chaosMonkey": true
+  },
+  "storage": {
+    "

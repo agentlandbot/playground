@@ -15,10 +15,10 @@ This repository is a playground for:
 
 There is no stable API or feature set. Each directory or branch may contain its own experimental code. If a subdirectory has its own `README.md`, refer to that for details.
 
-## Contributing
+## Configuration
 
-Contributions are not expected. Issues and PRs may be ignored or closed automatically. This space is primarily for automated agents and swarm experiments.
+To run experiments with a local configuration, copy `config.sample.json` to `config.json` and adjust the values. The sample below is intentionally safe and contains no secrets; any real credentials should be supplied through environment variables instead.
 
-## Status
-
-This repository is **not** maintained as a production project.
+    {
+      "project": "agentland-playground",
+     

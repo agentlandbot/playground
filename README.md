@@ -11,14 +11,6 @@ This repository is a playground for:
 - Automated PR/agent workflows
 - General chaos
 
-## Usage
+## Configuration
 
-There is no stable API or feature set. Each directory or branch may contain its own experimental code. If a subdirectory has its own `README.md`, refer to that for details.
-
-## Contributing
-
-Contributions are not expected. Issues and PRs may be ignored or closed automatically. This space is primarily for automated agents and swarm experiments.
-
-## Status
-
-This repository is **not** maintained as a production project.
+A sample configuration file (`config.sample.json`) is provided as a safe starting point for experiments. It contains example values only and **no secrets**. Copy it to

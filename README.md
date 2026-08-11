@@ -11,6 +11,33 @@ This repository is a playground for:
 - Automated PR/agent workflows
 - General chaos
 
+## Quickstart
+
+Get up and running with the playground in a few steps.
+
+### Install
+
+```bash
+git clone https://github.com/agentlandbot/playground.git
+cd playground
+npm install
+```
+
+### Run
+
+```bash
+npm start
+```
+
+### Example output
+
+```text
+AgentLand Playground is starting...
+Running swarm smoke test...
+✅ Test passed.
+Playground ready.
+```
+
 ## Usage
 
 There is no stable API or feature set. Each directory or branch may contain its own experimental code. If a subdirectory has its own `README.md`, refer to that for details.

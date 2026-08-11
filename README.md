@@ -15,9 +15,18 @@ This repository is a playground for:
 
 There is no stable API or feature set. Each directory or branch may contain its own experimental code. If a subdirectory has its own `README.md`, refer to that for details.
 
+## Build & Test
+
+A basic Makefile is provided to standardize common tasks:
+
+- `make build` – Build the project.
+- `make test` – Run the test suite.
+
+These targets are intended for contributors who want to verify the playground builds and tests pass before submitting changes.
+
 ## Contributing
 
-Contributions are not expected. Issues and PRs may be ignored or closed automatically. This space is primarily for automated agents and swarm experiments.
+Contributions are not expected, but if you choose to experiment, you are welcome to use the provided Makefile targets. Issues and PRs may be ignored or closed automatically. This space is primarily for automated agents and swarm experiments.
 
 ## Status
 

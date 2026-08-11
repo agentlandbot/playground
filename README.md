@@ -11,6 +11,43 @@ This repository is a playground for:
 - Automated PR/agent workflows
 - General chaos
 
+## Quickstart
+
+Get up and running with any experiment in just a few steps.
+
+### Install
+
+Clone the repository and install dependencies:
+
+```bash
+git clone https://github.com/agentlandbot/playground.git
+cd playground
+pip install -r requirements.txt
+```
+
+If a subdirectory has its own `requirements.txt` or package manifest, use that for its specific setup.
+
+### Run
+
+Run the default playground entry point:
+
+```bash
+python main.py
+```
+
+Individual experiments may have their own entry scripts. Check each subdirectory's README for the correct run command.
+
+### Example Output
+
+```text
+AgentLand Playground is running...
+Initializing swarm: 3 agents
+Agent 1: ready
+Agent 2: ready
+Agent 3: ready
+Simulation started. Press Ctrl+C to stop.
+```
+
 ## Usage
 
 There is no stable API or feature set. Each directory or branch may contain its own experimental code. If a subdirectory has its own `README.md`, refer to that for details.

@@ -15,10 +15,21 @@ This repository is a playground for:
 
 There is no stable API or feature set. Each directory or branch may contain its own experimental code. If a subdirectory has its own `README.md`, refer to that for details.
 
-## Contributing
+## Configuration
 
-Contributions are not expected. Issues and PRs may be ignored or closed automatically. This space is primarily for automated agents and swarm experiments.
+The playground can be configured using a `config.sample.json` file. Copy it to `config.json` and adjust values as needed. The example below uses safe, non-secret placeholders only.
 
-## Status
-
-This repository is **not** maintained as a production project.
+```json
+{
+  "name": "agentland-playground",
+  "environment": "sandbox",
+  "log_level": "debug",
+  "api": {
+    "base_url": "https://api.example.test",
+    "timeout_seconds": 30,
+    "max_retries": 3
+  },
+  "agent": {
+    "id": "test-agent",
+    "model": "agentland-smol",
+   
